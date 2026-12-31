@@ -75,7 +75,6 @@ g++ -std=c++17 "20DaysC++Coding/day-01/HelloC++andProgramStructure.cpp" -o app
 ---
 
 ## Author
-**This is one of my very beginning repos, after like 10 years, if you know me take screenshot of it and send me**
 
 **Talha Habib**
 GitHub: [@TalhaHabib-hub](https://github.com/TalhaHabib-hub)
